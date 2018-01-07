@@ -11,6 +11,7 @@ El contenido del repositorio está estructurado de la siguiente forma:
 * **Carpeta images**. Contiene las imagenes incluídas en la documentación:
 
 **cancer-mama.jpg**
+
 **formato_fichero.png**
 
 * **Carpeta src**. Carpeta con los ficheros que contienen el código para la realización del ejercicio:
