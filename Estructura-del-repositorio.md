@@ -1,6 +1,6 @@
 El contenido del repositorio está estructurado de la siguiente forma:
 
-* **Carpeta datasets**. Contiene los ficheros que forman el dataset que se ha empleado en el ejercicio:
+* **Carpeta dataset**. Contiene los ficheros que forman el dataset que se ha empleado en el ejercicio:
 
 **breast-cancer.txt**. Dataset original empleado en el ejercicio.
 
@@ -12,3 +12,7 @@ El contenido del repositorio está estructurado de la siguiente forma:
 
 **cancer-mama.jpg**
 **formato_fichero.png**
+
+* **Carpeta src**. Carpeta con los ficheros que contienen el código para la realización del ejercicio:
+
+**practica_2.Rmd**
