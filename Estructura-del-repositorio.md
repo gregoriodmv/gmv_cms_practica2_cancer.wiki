@@ -16,5 +16,7 @@ El contenido del repositorio está estructurado de la siguiente forma:
 
 * **Carpeta src**. Carpeta con los ficheros que contienen el código para la realización del ejercicio:
 
+**practica_2.Rmd**
+
 * **practica_2.pdf**. Fichero que contiene la solución a las preguntas de la práctica. NOTA. Las preguntas se van respondiendo según se va desarrollando el ejercicio, por lo que no siempre se corresponden exáctamente con los puntos indicados en el enunciado.
 * **README.md**. Fichero principal del repositorio que contiene la solución a las preguntas de la práctica.
