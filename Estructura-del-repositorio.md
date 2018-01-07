@@ -7,3 +7,8 @@ El contenido del repositorio está estructurado de la siguiente forma:
 **breast-cancer.csv**. Dataset original convertido a .csv.
 
 **breast_cancer_clean.csv**. Dataset final una vez realizadas las modificaciones necesarias durante el ejercicio.
+
+* **Carpeta images**. Contiene las imagenes incluídas en la documentación:
+
+**cancer-mama.jpg**
+**formato_fichero.png**
